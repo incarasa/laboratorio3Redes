@@ -38,7 +38,7 @@ int main() {
         return 1;
     }
 
-    // 1️⃣ Suscribirse
+    // Suscribirse
     if (send(sock, sendbuf, (int)strlen(sendbuf), 0) == SOCKET_ERROR) {
         printf("send fallo: %d\n", WSAGetLastError());
         closesocket(sock);
@@ -48,7 +48,7 @@ int main() {
 
     printf("Suscrito al tema A_vs_B. Esperando mensajes...\n");
 
-    // 2️⃣ Escuchar continuamente
+    // Escuchar continuamente
     while (1) {
         recvlen = recv(sock, recvbuf, BUFFER_SIZE - 1, 0);
         if (recvlen > 0) {

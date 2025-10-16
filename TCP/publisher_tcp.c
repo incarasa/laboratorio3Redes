@@ -5,7 +5,7 @@
 #define SERVER_IP   "127.0.0.1"
 #define SERVER_PORT 8080
 #define BUFFER_SIZE 2048
-#define TOPIC       "A_vs_B"   // cámbialo si quieres
+#define TOPIC       "A_vs_B"   // se puede cambiar al tema que se desee
 
 int main() {
     WSADATA wsa;
@@ -43,7 +43,7 @@ int main() {
     printf("Publisher conectado. Escribe eventos y ENTER.\n");
     printf("Comandos: QUIT (salir)\n\n");
 
-    // bucle interactivo: cada línea que escribes se manda como PUB <TOPIC> <mensaje>\n
+    // bucle interactivo: cada línea escrita se manda como PUB <TOPIC> <mensaje>\n
     while (1) {
         printf("> ");
         if (!fgets(line, sizeof(line), stdin)) break;      // EOF
